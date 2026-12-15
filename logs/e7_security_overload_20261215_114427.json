@@ -1,0 +1,28 @@
+{
+  "metadata": {
+    "reps": 1,
+    "quick": true
+  },
+  "results": [
+    {
+      "defense_profile": "naive_strict_ip_limit",
+      "legit_nat_clients": 60,
+      "slow_clients": 40,
+      "reps": 1,
+      "legit_completion_pct": 5.0,
+      "legit_p95_ms": 17.326,
+      "connect_failures": 0.0,
+      "server_evicted_timeouts": 0.0
+    },
+    {
+      "defense_profile": "nat_aware_hardened",
+      "legit_nat_clients": 60,
+      "slow_clients": 40,
+      "reps": 1,
+      "legit_completion_pct": 100.0,
+      "legit_p95_ms": 89.332,
+      "connect_failures": 0.0,
+      "server_evicted_timeouts": 40.0
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "metadata": {
+    "reps": 1,
+    "quick": true
+  },
+  "results": [
+    {
+      "clients": 300,
+      "backlog": 16,
+      "burst_sec": 2.0,
+      "reps": 1,
+      "setup_mean_ms": 3.892,
+      "setup_mean_ci95": 0.0,
+      "setup_p95_ms": 7.534,
+      "setup_max_ms": 10.672,
+      "login_p95_ms": 62.293,
+      "connect_failures": 0.0,
+      "tcp_states_sample": "{'LISTENING': 1, 'TIME_WAIT': 301}"
+    },
+    {
+      "clients": 300,
+      "backlog": 16,
+      "burst_sec": 5.0,
+      "reps": 1,
+      "setup_mean_ms": 3.261,
+      "setup_mean_ci95": 0.0,
+      "setup_p95_ms": 6.081,
+      "setup_max_ms": 8.986,
+      "login_p95_ms": 61.588,
+      "connect_failures": 0.0,
+      "tcp_states_sample": "{'LISTENING': 1, 'TIME_WAIT': 301}"
+    },
+    {
+      "clients": 300,
+      "backlog": 512,
+      "burst_sec": 2.0,
+      "reps": 1,
+      "setup_mean_ms": 3.915,
+      "setup_mean_ci95": 0.0,
+      "setup_p95_ms": 7.392,
+      "setup_max_ms": 10.211,
+      "login_p95_ms": 39.672,
+      "connect_failures": 0.0,
+      "tcp_states_sample": "{'LISTENING': 1, 'TIME_WAIT': 301}"
+    },
+    {
+      "clients": 300,
+      "backlog": 512,
+      "burst_sec": 5.0,
+      "reps": 1,
+      "setup_mean_ms": 3.559,
+      "setup_mean_ci95": 0.0,
+      "setup_p95_ms": 7.391,
+      "setup_max_ms": 11.407,
+      "login_p95_ms": 32.912,
+      "connect_failures": 0.0,
+      "tcp_states_sample": "{'LISTENING': 1, 'TIME_WAIT': 302}"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+scenario,persistent,server_closes,clients,reps,time_wait_sockets,time_wait_ci95,mean_ms,connect_failures,throughput_rps
+persistent_client_closes,True,False,150,1,151.0,0.0,145.524,0.0,398.87
+per_request_client_closes,False,False,150,1,1051.0,0.0,211.834,0.0,336.27
+persistent_server_closes,True,True,150,1,163.0,0.0,164.027,0.0,375.72

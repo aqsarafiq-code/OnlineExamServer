@@ -1,0 +1,60 @@
+{
+  "metadata": {
+    "reps": 1,
+    "quick": true
+  },
+  "results": [
+    {
+      "profile": "nagle_on_default_buf",
+      "tcp_nodelay": false,
+      "sndbuf": 0,
+      "rcvbuf": 0,
+      "clients": 150,
+      "reps": 1,
+      "save_p95_ms": 408.266,
+      "save_p95_ci95": 0.0,
+      "paper_p95_ms": 408.892,
+      "jains_fairness": 0.8334,
+      "throughput_rps": 264.42
+    },
+    {
+      "profile": "nodelay_on_default_buf",
+      "tcp_nodelay": true,
+      "sndbuf": 0,
+      "rcvbuf": 0,
+      "clients": 150,
+      "reps": 1,
+      "save_p95_ms": 304.724,
+      "save_p95_ci95": 0.0,
+      "paper_p95_ms": 295.367,
+      "jains_fairness": 0.7467,
+      "throughput_rps": 311.43
+    },
+    {
+      "profile": "nodelay_on_8kb_buf",
+      "tcp_nodelay": true,
+      "sndbuf": 8192,
+      "rcvbuf": 8192,
+      "clients": 150,
+      "reps": 1,
+      "save_p95_ms": 362.277,
+      "save_p95_ci95": 0.0,
+      "paper_p95_ms": 366.343,
+      "jains_fairness": 0.9687,
+      "throughput_rps": 306.86
+    },
+    {
+      "profile": "nodelay_on_64kb_buf",
+      "tcp_nodelay": true,
+      "sndbuf": 65536,
+      "rcvbuf": 65536,
+      "clients": 150,
+      "reps": 1,
+      "save_p95_ms": 404.869,
+      "save_p95_ci95": 0.0,
+      "paper_p95_ms": 390.095,
+      "jains_fairness": 0.8388,
+      "throughput_rps": 256.13
+    }
+  ]
+}

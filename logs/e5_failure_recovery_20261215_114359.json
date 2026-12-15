@@ -1,0 +1,28 @@
+{
+  "metadata": {
+    "reps": 1,
+    "quick": true
+  },
+  "results": [
+    {
+      "scenario": "5pct_client_disconnect_resume",
+      "clients": 100,
+      "reps": 1,
+      "lost_acked_answers": 0,
+      "duplicate_answers": 0,
+      "avg_reconnects": 14.0,
+      "p95_ms": 37.687,
+      "recovery_time_ms": 0.0
+    },
+    {
+      "scenario": "server_crash_restart_resume",
+      "clients": 30,
+      "reps": 1,
+      "lost_acked_answers": 0,
+      "duplicate_answers": 0,
+      "avg_reconnects": 30,
+      "p95_ms": 0.0,
+      "recovery_time_ms": 1412.87
+    }
+  ]
+}

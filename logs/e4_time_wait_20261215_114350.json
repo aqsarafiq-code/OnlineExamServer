@@ -1,0 +1,44 @@
+{
+  "metadata": {
+    "reps": 1,
+    "quick": true
+  },
+  "results": [
+    {
+      "scenario": "persistent_client_closes",
+      "persistent": true,
+      "server_closes": false,
+      "clients": 150,
+      "reps": 1,
+      "time_wait_sockets": 151.0,
+      "time_wait_ci95": 0.0,
+      "mean_ms": 145.524,
+      "connect_failures": 0.0,
+      "throughput_rps": 398.87
+    },
+    {
+      "scenario": "per_request_client_closes",
+      "persistent": false,
+      "server_closes": false,
+      "clients": 150,
+      "reps": 1,
+      "time_wait_sockets": 1051.0,
+      "time_wait_ci95": 0.0,
+      "mean_ms": 211.834,
+      "connect_failures": 0.0,
+      "throughput_rps": 336.27
+    },
+    {
+      "scenario": "persistent_server_closes",
+      "persistent": true,
+      "server_closes": true,
+      "clients": 150,
+      "reps": 1,
+      "time_wait_sockets": 163.0,
+      "time_wait_ci95": 0.0,
+      "mean_ms": 164.027,
+      "connect_failures": 0.0,
+      "throughput_rps": 375.72
+    }
+  ]
+}

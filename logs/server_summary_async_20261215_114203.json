@@ -1,0 +1,85 @@
+{
+  "timestamp": 1797316927.706,
+  "elapsed_sec": 4.44,
+  "mode": "async",
+  "total_accepts": 109,
+  "active_connections": 0,
+  "peak_connections": 100,
+  "rejected_connections": 0,
+  "timeouts": 0,
+  "protocol_errors": 0,
+  "total_requests": 614,
+  "requests_by_type": {
+    "LOGIN": 101,
+    "GET_PAPER": 101,
+    "SAVE": 203,
+    "RESUME": 7,
+    "HEARTBEAT": 101,
+    "SUBMIT": 101
+  },
+  "errors_by_code": {},
+  "all_latency": {
+    "count": 614,
+    "mean_ms": 33.534,
+    "p50_ms": 27.139,
+    "p95_ms": 78.753,
+    "p99_ms": 105.664,
+    "max_ms": 137.31
+  },
+  "by_type_latency": {
+    "LOGIN": {
+      "count": 101,
+      "mean_ms": 36.209,
+      "p50_ms": 29.693,
+      "p95_ms": 78.451,
+      "p99_ms": 95.793,
+      "max_ms": 105.713
+    },
+    "GET_PAPER": {
+      "count": 101,
+      "mean_ms": 26.448,
+      "p50_ms": 25.478,
+      "p95_ms": 57.252,
+      "p99_ms": 79.495,
+      "max_ms": 84.124
+    },
+    "SAVE": {
+      "count": 203,
+      "mean_ms": 40.418,
+      "p50_ms": 33.107,
+      "p95_ms": 90.027,
+      "p99_ms": 105.241,
+      "max_ms": 120.117
+    },
+    "RESUME": {
+      "count": 7,
+      "mean_ms": 23.001,
+      "p50_ms": 22.053,
+      "p95_ms": 41.998,
+      "p99_ms": 47.285,
+      "max_ms": 48.606
+    },
+    "HEARTBEAT": {
+      "count": 101,
+      "mean_ms": 28.134,
+      "p50_ms": 25.697,
+      "p95_ms": 54.217,
+      "p99_ms": 69.378,
+      "max_ms": 73.34
+    },
+    "SUBMIT": {
+      "count": 101,
+      "mean_ms": 30.237,
+      "p50_ms": 24.804,
+      "p95_ms": 90.326,
+      "p99_ms": 115.5,
+      "max_ms": 137.31
+    }
+  },
+  "resources": {
+    "pid": 11712,
+    "rss_mb": 0.0,
+    "cpu_sec": 2.781,
+    "threads": 13
+  }
+}

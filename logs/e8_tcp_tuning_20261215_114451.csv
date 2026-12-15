@@ -1,0 +1,5 @@
+profile,tcp_nodelay,sndbuf,rcvbuf,clients,reps,save_p95_ms,save_p95_ci95,paper_p95_ms,jains_fairness,throughput_rps
+nagle_on_default_buf,False,0,0,150,1,408.266,0.0,408.892,0.8334,264.42
+nodelay_on_default_buf,True,0,0,150,1,304.724,0.0,295.367,0.7467,311.43
+nodelay_on_8kb_buf,True,8192,8192,150,1,362.277,0.0,366.343,0.9687,306.86
+nodelay_on_64kb_buf,True,65536,65536,150,1,404.869,0.0,390.095,0.8388,256.13

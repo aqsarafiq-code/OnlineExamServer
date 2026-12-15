@@ -1,0 +1,72 @@
+{
+  "metadata": {
+    "reps": 1,
+    "quick": true
+  },
+  "results": [
+    {
+      "mode": "threaded",
+      "clients": 100,
+      "reps": 1,
+      "mean_ms": 56.876,
+      "mean_ci95": 0.0,
+      "p95_ms": 149.865,
+      "p95_ci95": 0.0,
+      "p99_ms": 218.19,
+      "throughput_rps": 243.71,
+      "throughput_ci95": 0.0,
+      "error_pct": 0.0,
+      "server_rss_mb": 0.0,
+      "server_cpu_sec": 2.531,
+      "server_threads": 1.0
+    },
+    {
+      "mode": "threaded",
+      "clients": 300,
+      "reps": 1,
+      "mean_ms": 270.947,
+      "mean_ci95": 0.0,
+      "p95_ms": 680.854,
+      "p95_ci95": 0.0,
+      "p99_ms": 972.669,
+      "throughput_rps": 438.91,
+      "throughput_ci95": 0.0,
+      "error_pct": 0.0,
+      "server_rss_mb": 0.0,
+      "server_cpu_sec": 4.578,
+      "server_threads": 1.0
+    },
+    {
+      "mode": "async",
+      "clients": 100,
+      "reps": 1,
+      "mean_ms": 37.437,
+      "mean_ci95": 0.0,
+      "p95_ms": 98.556,
+      "p95_ci95": 0.0,
+      "p99_ms": 121.278,
+      "throughput_rps": 255.02,
+      "throughput_ci95": 0.0,
+      "error_pct": 0.0,
+      "server_rss_mb": 0.0,
+      "server_cpu_sec": 2.172,
+      "server_threads": 13.0
+    },
+    {
+      "mode": "async",
+      "clients": 300,
+      "reps": 1,
+      "mean_ms": 287.199,
+      "mean_ci95": 0.0,
+      "p95_ms": 464.861,
+      "p95_ci95": 0.0,
+      "p99_ms": 589.541,
+      "throughput_rps": 404.2,
+      "throughput_ci95": 0.0,
+      "error_pct": 0.0,
+      "server_rss_mb": 0.0,
+      "server_cpu_sec": 5.438,
+      "server_threads": 13.0
+    }
+  ]
+}

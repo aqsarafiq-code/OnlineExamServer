@@ -1,0 +1,3 @@
+defense_profile,legit_nat_clients,slow_clients,reps,legit_completion_pct,legit_p95_ms,connect_failures,server_evicted_timeouts
+naive_strict_ip_limit,60,40,1,5.0,17.326,0.0,0.0
+nat_aware_hardened,60,40,1,100.0,89.332,0.0,40.0

@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "reps": 1,
+    "quick": true
+  },
+  "results": [
+    {
+      "group": "campus_lab",
+      "clients_total": 100,
+      "reps": 1,
+      "p95_ms": 101.728,
+      "p95_ci95": 0.0,
+      "overall_jains_fairness": 0.8247,
+      "dead_peer_eviction_ms": 2007.7
+    },
+    {
+      "group": "hostel_broadband",
+      "clients_total": 100,
+      "reps": 1,
+      "p95_ms": 117.639,
+      "p95_ci95": 0.0,
+      "overall_jains_fairness": 0.8247,
+      "dead_peer_eviction_ms": 2007.7
+    },
+    {
+      "group": "mobile_data",
+      "clients_total": 100,
+      "reps": 1,
+      "p95_ms": 207.493,
+      "p95_ci95": 0.0,
+      "overall_jains_fairness": 0.8247,
+      "dead_peer_eviction_ms": 2007.7
+    }
+  ]
+}

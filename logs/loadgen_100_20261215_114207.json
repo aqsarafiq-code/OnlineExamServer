@@ -1,0 +1,92 @@
+{
+  "clients": 100,
+  "seed": 42,
+  "duration_sec": 2.492,
+  "total_requests": 606,
+  "successful_requests": 606,
+  "failed_requests": 0,
+  "error_rate": 0.0,
+  "connect_failures": 0,
+  "reconnects": 6,
+  "acked_saves_count": 200,
+  "acked_submits": 100,
+  "throughput_rps": 243.22,
+  "jains_fairness": 0.6438,
+  "connect_latency": {
+    "count": 106,
+    "mean_ms": 4.411,
+    "p50_ms": 4.148,
+    "p95_ms": 7.825,
+    "p99_ms": 10.088,
+    "max_ms": 10.747
+  },
+  "request_latency": {
+    "count": 606,
+    "mean_ms": 93.422,
+    "p50_ms": 89.198,
+    "p95_ms": 205.326,
+    "p99_ms": 229.632,
+    "max_ms": 275.825
+  },
+  "by_type_latency": {
+    "LOGIN": {
+      "count": 100,
+      "mean_ms": 103.1,
+      "p50_ms": 97.422,
+      "p95_ms": 213.454,
+      "p99_ms": 223.343,
+      "max_ms": 229.79
+    },
+    "GET_PAPER": {
+      "count": 100,
+      "mean_ms": 101.565,
+      "p50_ms": 104.279,
+      "p95_ms": 199.116,
+      "p99_ms": 205.997,
+      "max_ms": 218.393
+    },
+    "SAVE": {
+      "count": 200,
+      "mean_ms": 106.832,
+      "p50_ms": 105.375,
+      "p95_ms": 210.092,
+      "p99_ms": 258.713,
+      "max_ms": 275.825
+    },
+    "HEARTBEAT": {
+      "count": 100,
+      "mean_ms": 97.539,
+      "p50_ms": 99.246,
+      "p95_ms": 198.994,
+      "p99_ms": 216.189,
+      "max_ms": 229.91
+    },
+    "RESUME": {
+      "count": 6,
+      "mean_ms": 101.849,
+      "p50_ms": 119.889,
+      "p95_ms": 149.037,
+      "p99_ms": 153.151,
+      "max_ms": 154.179
+    },
+    "SUBMIT": {
+      "count": 100,
+      "mean_ms": 44.156,
+      "p50_ms": 35.434,
+      "p95_ms": 104.559,
+      "p99_ms": 159.848,
+      "max_ms": 179.82
+    }
+  },
+  "by_group_latency": {
+    "local": {
+      "count": 606,
+      "mean_ms": 93.422,
+      "p50_ms": 89.198,
+      "p95_ms": 205.326,
+      "p99_ms": 229.632,
+      "max_ms": 275.825
+    }
+  },
+  "error_counts": {}
+}

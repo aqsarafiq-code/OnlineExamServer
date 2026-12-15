@@ -1,0 +1,56 @@
+{
+  "metadata": {
+    "reps": 1,
+    "quick": true
+  },
+  "results": [
+    {
+      "clients": 300,
+      "flush_policy": "per_save",
+      "tcp_nodelay": true,
+      "reps": 1,
+      "submit_mean_ms": 17.033,
+      "submit_mean_ci95": 0.0,
+      "submit_p95_ms": 38.52,
+      "submit_p99_ms": 51.697,
+      "jains_fairness": 0.8046,
+      "acked_submits_avg": 300.0
+    },
+    {
+      "clients": 300,
+      "flush_policy": "group_commit",
+      "tcp_nodelay": true,
+      "reps": 1,
+      "submit_mean_ms": 46.904,
+      "submit_mean_ci95": 0.0,
+      "submit_p95_ms": 66.289,
+      "submit_p99_ms": 73.327,
+      "jains_fairness": 0.7502,
+      "acked_submits_avg": 300.0
+    },
+    {
+      "clients": 300,
+      "flush_policy": "per_save",
+      "tcp_nodelay": false,
+      "reps": 1,
+      "submit_mean_ms": 16.281,
+      "submit_mean_ci95": 0.0,
+      "submit_p95_ms": 40.77,
+      "submit_p99_ms": 56.473,
+      "jains_fairness": 0.9511,
+      "acked_submits_avg": 300.0
+    },
+    {
+      "clients": 300,
+      "flush_policy": "group_commit",
+      "tcp_nodelay": false,
+      "reps": 1,
+      "submit_mean_ms": 43.275,
+      "submit_mean_ci95": 0.0,
+      "submit_p95_ms": 65.479,
+      "submit_p99_ms": 80.504,
+      "jains_fairness": 0.9209,
+      "acked_submits_avg": 300.0
+    }
+  ]
+}

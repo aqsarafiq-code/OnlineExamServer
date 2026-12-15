@@ -1,0 +1,4 @@
+group,clients_total,reps,p95_ms,p95_ci95,overall_jains_fairness,dead_peer_eviction_ms
+campus_lab,100,1,37.964,0.0,0.9311,2004.6
+hostel_broadband,100,1,38.18,0.0,0.9311,2004.6
+mobile_data,100,1,30.389,0.0,0.9311,2004.6
